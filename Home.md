@@ -1,1 +1,1 @@
-Welcome to the SoC-LAB1 wiki!
+Welcome to the LAB1 wiki!
